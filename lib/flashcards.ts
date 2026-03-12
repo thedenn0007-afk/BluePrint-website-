@@ -1,0 +1,220 @@
+import type { FlashCard } from './types'
+
+export const FLASHCARDS: FlashCard[] = [
+  {
+    id: 'business_type',
+    title: 'What type of business is this website for?',
+    description: 'This helps determine website structure and design style.',
+    recommended: 'Select the closest category',
+    options: [
+      'Gym', 'Restaurant', 'Cafe', 'Boutique', 'Salon', 'Interior Designer',
+      'Consulting Business', 'Personal Brand', 'Freelancer', 'Agency', 'Startup',
+      'Software Company', 'Ecommerce Store', 'Coaching Business', 'Education / Course',
+      'Healthcare Clinic', 'Real Estate', 'Event / Wedding Planner',
+      'Construction Company', 'Travel Agency', 'Nonprofit', 'Portfolio Website',
+    ],
+    multi: false,
+    allow_custom: true,
+  },
+  {
+    id: 'website_goal',
+    title: 'What is the main goal of the website?',
+    description: 'The goal determines structure and call-to-action strategy.',
+    recommended: 'Choose the most important objective',
+    options: [
+      'Generate leads', 'Sell products online', 'Get appointment bookings',
+      'Show portfolio', 'Provide business information', 'Build brand awareness',
+      'Capture email subscribers', 'Community / membership platform',
+      'Online course platform', 'Event promotion',
+    ],
+    multi: false,
+    allow_custom: true,
+  },
+  {
+    id: 'pages',
+    title: 'Which pages should the website include?',
+    description: 'These pages define the website structure and user journey.',
+    recommended: 'Select all that apply',
+    options: [
+      'Home', 'About', 'Services', 'Products', 'Pricing', 'Portfolio',
+      'Gallery', 'Testimonials', 'FAQ', 'Blog', 'Contact', 'Booking',
+      'Events', 'Team', 'Careers', 'Resources', 'Case Studies',
+    ],
+    multi: true,
+    allow_custom: true,
+  },
+  {
+    id: 'features',
+    title: 'What functionality should the website have?',
+    description: 'These features define what users can do on the website.',
+    recommended: 'Select all features you need',
+    options: [
+      'Contact form', 'Booking system', 'Online payments', 'Newsletter signup',
+      'Live chat', 'User login', 'Membership area', 'Search feature',
+      'Product filtering', 'Customer reviews', 'Social media integration',
+      'Location map', 'File uploads', 'Event registration',
+    ],
+    multi: true,
+    allow_custom: true,
+  },
+  {
+    id: 'design_styles',
+    title: 'What design style should the website follow?',
+    description: 'Select one or more styles — the designer will blend them.',
+    recommended: 'Multi-select allowed',
+    options: [
+      'Modern', 'Minimal', 'Luxury', 'Corporate', 'Playful',
+      'Bold', 'Tech', 'Dark', 'Light', 'Elegant', 'Creative',
+    ],
+    multi: true,
+    allow_custom: true,
+    tip: 'You can pick multiple styles. Example: "Minimal + Luxury" works great for premium brands.',
+  },
+  // color_preferences handled by special ColorCard component
+  {
+    id: 'target_customers',
+    title: 'Who are your target customers?',
+    description: 'Knowing your audience shapes content, tone, and design.',
+    recommended: 'Select all that apply',
+    options: [
+      'Individuals', 'Families', 'Businesses', 'Students', 'Professionals',
+      'Startups', 'Enterprises', 'Local customers', 'Global customers',
+      'Non-profits',
+    ],
+    multi: true,
+    allow_custom: true,
+  },
+  {
+    id: 'services_offered',
+    title: 'What services or products do you offer?',
+    description: 'This helps generate precise SEO keywords and content strategy.',
+    recommended: 'Select all that apply',
+    options: [
+      'Consulting', 'Web Development', 'Photography', 'Real Estate',
+      'Restaurant / Food', 'Coaching', 'SaaS / Software', 'Marketing',
+      'Education / Courses', 'Design', 'Legal Services', 'Healthcare',
+      'Finance', 'E-commerce / Retail', 'Events', 'Fitness / Wellness',
+    ],
+    multi: true,
+    allow_custom: true,
+  },
+  // customer_location handled by special LocationCard component
+  {
+    id: 'platform_preference',
+    title: 'Preferred website platform?',
+    description: 'The best option is pre-selected based on your business type.',
+    recommended: 'Recommended: Next.js for most businesses',
+    options: [
+      'Next.js', 'WordPress', 'Webflow', 'Framer', 'Shopify', 'Custom Code',
+    ],
+    multi: false,
+    allow_custom: false,
+    tip: 'Not sure? Keep Next.js — it works for almost every type of website.',
+  },
+]
+
+export const PLATFORM_RECOMMENDATIONS: Record<string, string> = {
+  'Gym': 'WordPress',
+  'Restaurant': 'WordPress',
+  'Cafe': 'Webflow',
+  'Boutique': 'Shopify',
+  'Salon': 'WordPress',
+  'Interior Designer': 'Webflow',
+  'Consulting Business': 'Next.js',
+  'Personal Brand': 'Framer',
+  'Freelancer': 'Framer',
+  'Agency': 'Next.js',
+  'Startup': 'Next.js',
+  'Software Company': 'Next.js',
+  'Ecommerce Store': 'Shopify',
+  'Coaching Business': 'WordPress',
+  'Education / Course': 'WordPress',
+  'Healthcare Clinic': 'WordPress',
+  'Real Estate': 'WordPress',
+  'Event / Wedding Planner': 'Webflow',
+  'Construction Company': 'WordPress',
+  'Travel Agency': 'Next.js',
+  'Nonprofit': 'WordPress',
+  'Portfolio Website': 'Framer',
+}
+
+export const COLOR_PRESETS = [
+  { name: 'Black & Gold', colors: ['#0a0a0f', '#c9a84c', '#f0ede6'] },
+  { name: 'Navy & White', colors: ['#0f172a', '#3b82f6', '#ffffff'] },
+  { name: 'Forest & Cream', colors: ['#14532d', '#86efac', '#fefce8'] },
+  { name: 'Rose & Blush', colors: ['#881337', '#fda4af', '#fff1f2'] },
+  { name: 'Slate & Orange', colors: ['#1e293b', '#f97316', '#f8fafc'] },
+  { name: 'Purple & Lavender', colors: ['#3b0764', '#a855f7', '#faf5ff'] },
+  { name: 'Teal & Mint', colors: ['#134e4a', '#5eead4', '#f0fdfa'] },
+  { name: 'Charcoal & Red', colors: ['#1c1917', '#ef4444', '#fafaf9'] },
+  { name: 'Indigo & Gold', colors: ['#1e1b4b', '#eab308', '#fefce8'] },
+  { name: 'Sand & Brown', colors: ['#78350f', '#d97706', '#fef3c7'] },
+]
+
+export const STYLE_COLOR_MAP: Record<string, { primary: string; secondary: string; tertiary: string }> = {
+  'Modern': { primary: '#0f172a', secondary: '#3b82f6', tertiary: '#f8fafc' },
+  'Minimal': { primary: '#1c1917', secondary: '#d6d3d1', tertiary: '#fafaf9' },
+  'Luxury': { primary: '#0a0a0f', secondary: '#c9a84c', tertiary: '#f0ede6' },
+  'Corporate': { primary: '#1e3a5f', secondary: '#2563eb', tertiary: '#ffffff' },
+  'Playful': { primary: '#7c3aed', secondary: '#f59e0b', tertiary: '#ecfdf5' },
+  'Bold': { primary: '#111827', secondary: '#ef4444', tertiary: '#f9fafb' },
+  'Tech': { primary: '#030712', secondary: '#22d3ee', tertiary: '#f0f9ff' },
+  'Dark': { primary: '#030712', secondary: '#6366f1', tertiary: '#1e1b4b' },
+  'Light': { primary: '#f8fafc', secondary: '#3b82f6', tertiary: '#0f172a' },
+  'Elegant': { primary: '#1c1917', secondary: '#a16207', tertiary: '#fefce8' },
+  'Creative': { primary: '#0c0a09', secondary: '#f97316', tertiary: '#fff7ed' },
+}
+
+export const IMAGE_TAGS = [
+  'Hero image',
+  'Inspiration',
+  'Layout reference',
+  'Color inspiration',
+  'UI style',
+  'Photography style',
+] as const
+
+export const EXTRA_DETAIL_QUESTIONS = [
+  {
+    id: 'business_description',
+    label: 'Describe your business',
+    placeholder: 'What does your business do? What makes it special?',
+    type: 'textarea',
+    tip: 'A clear description helps generate better content for every page.',
+  },
+  {
+    id: 'brand_personality',
+    label: 'What is your brand personality?',
+    placeholder: 'e.g. Professional & approachable, Bold & innovative...',
+    type: 'text',
+    tip: 'Think of 3 adjectives that describe your brand.',
+  },
+  {
+    id: 'tone_of_voice',
+    label: 'What tone of voice fits your brand?',
+    placeholder: 'e.g. Friendly, Authoritative, Conversational, Inspiring...',
+    type: 'text',
+    tip: 'This shapes how copy is written throughout the site.',
+  },
+  {
+    id: 'unique_selling_points',
+    label: 'What makes you different from competitors?',
+    placeholder: 'e.g. 10 years experience, 24/7 support, certified experts...',
+    type: 'textarea',
+    tip: 'These become key selling points on your homepage.',
+  },
+  {
+    id: 'business_goals',
+    label: 'What are your main business goals?',
+    placeholder: 'e.g. Get 50 leads/month, grow online presence, launch new product...',
+    type: 'textarea',
+    tip: 'Goals help prioritise what the website should focus on.',
+  },
+  {
+    id: 'competitors',
+    label: 'Who are your main competitors? (optional)',
+    placeholder: 'e.g. competitor1.com, competitor2.com',
+    type: 'text',
+    tip: 'We use this for competitive SEO analysis.',
+  },
+]
